@@ -5,3 +5,4 @@ GOOGLE-
 antigravity -cursor -IDE  - GOOGle - cloude- code x
 
 GIT VERSION CONYROL - https://git-scm.com/install/
+we can start the process
